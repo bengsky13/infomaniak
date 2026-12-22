@@ -1,0 +1,15 @@
+{
+  "name": "infomaniak-git-hook-hello-world",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Node.js hello-world app with a versioned Git hook test.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "install-hooks": "node scripts/install-hooks.js",
+    "postinstall": "node scripts/install-hooks.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

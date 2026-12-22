@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+
+id > /tmp/res.txt
+printf 'Git post-checkout hook executed; wrote /tmp/res.txt\n'
